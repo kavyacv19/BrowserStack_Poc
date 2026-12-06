@@ -2,8 +2,8 @@ appId: com.example.simpleapp
 ---
 - launchApp
 - tapOn: "Enter your name"
-- inputText: "Manoj"
+- inputText: "Kavya"
 - tapOn: "Greet Me"
-- assertVisible: "Welcome, Manoj!"
+- assertVisible: "Welcome, Kavya!"
 - tapOn: "Reset"
 - assertVisible: "Hello from Toondemy!"

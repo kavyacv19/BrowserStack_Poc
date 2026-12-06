@@ -2,7 +2,7 @@ import SwiftUI
 
 struct ContentView: View {
     @State private var name: String = ""
-    @State private var greetingText: String = "Hello from GitHub Actions CI!"
+    @State private var greetingText: String = "Hello from Toondemy!"
 
     var body: some View {
         VStack(spacing: 20) {
@@ -28,7 +28,7 @@ struct ContentView: View {
 
                 Button("Reset") {
                     name = ""
-                    greetingText = "Hello from GitHub Actions CI!"
+                    greetingText = "Hello from Toondemy!"
                 }
                 .buttonStyle(.bordered)
             }

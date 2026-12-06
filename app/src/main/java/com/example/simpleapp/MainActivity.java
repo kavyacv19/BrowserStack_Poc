@@ -28,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
 
         resetButton.setOnClickListener(v -> {
             nameInput.setText("");
-            helloText.setText("Hello from GitHub Actions CI!");
+            helloText.setText("Hello from Toondemy!");
         });
     }
 }
