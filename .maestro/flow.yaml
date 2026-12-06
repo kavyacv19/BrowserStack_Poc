@@ -1,8 +1,10 @@
 appId: com.example.simpleapp
 ---
 - launchApp
+- waitForAnimationToEnd
 - assertVisible: "Hello from Toondemy!"
 - tapOn: "Enter your name"
 - inputText: "Kavya"
+- hideKeyboard
 - tapOn: "Greet Me"
 - assertVisible: "Welcome, Kavya!"
