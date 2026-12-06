@@ -6,4 +6,4 @@ appId: com.example.simpleapp
 - tapOn: "Greet Me"
 - assertVisible: "Welcome, Manoj!"
 - tapOn: "Reset"
-- assertVisible: "Hello from GitHub Actions CI!"
+- assertVisible: "Hello from Toondemy!"
