@@ -16,3 +16,4 @@ A minimal Android application pre-configured with a GitHub Actions workflow that
    git push -u origin main
    ```
 4. Open the **Actions** tab in your GitHub repository to monitor the build and download `simple-android-app-debug` under **Artifacts**.
+#BrowserStack POC - CI/CD trigger test
